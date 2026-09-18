@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "2ffbf7596c91bc02aea225e8",
+  "owner": "pbgkqv",
+  "repo": "page-989c4a6231a016975de0e240",
+  "title": "按摩院(Amy)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "989c4a6231a016975de0e240",
+      "a": "按摩院(Amy)",
+      "b": "免费订阅导入",
+      "entity": "按摩院(Amy)",
+      "brand": "按摩院(Amy)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "34614846fa873ee60b2ed6a5e0d6c2109105ae787419b223dcf24e012932b359",
+      "content": {
+        "primary_entity": "按摩院(Amy)",
+        "keyword1": "按摩院(Amy)",
+        "keyword2": "免费订阅导入",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统匹配客户端，查看对应订阅配置说明。",
+          "AI_CLIENTS_TITLE": "选择适配客户端",
+          "AI_CLOSING_TEXT": "对照设备与流量需求选定套餐，按客户端文档完成配置即可开始使用。",
+          "AI_CLOSING_TITLE": "按需选套餐，顺畅连全球",
+          "AI_DESCRIPTION": "，围绕设备数量、流量周期和线路类型提供基础版、旗舰版与团队版三档配置，月付或年付均可，方便按实际使用场景挑选。",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量到订阅周期，按实际需求快速定位。",
+          "AI_FEATURES_TITLE": "套餐与设备匹配",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB，适合单人轻量使用；旗舰版每月300GB，满足多设备日常流媒体与游戏。",
+          "AI_FEATURE_TEXT_2": "基础版支持3台设备，旗舰版支持5台，团队版可支持20台设备同时在线，按人数挑选更清晰。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省：基础版年付150元，旗舰版年付350元，团队版年付850元。",
+          "AI_FEATURE_TITLE_1": "按流量选版本",
+          "AI_FEATURE_TITLE_2": "按设备数匹配",
+          "AI_FEATURE_TITLE_3": "按月或按年付",
+          "AI_GUIDE_INTRO": "先确认设备与用量，再对照客户端文档导入订阅，过程清晰。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "按摩院(Amy)提供基础版、旗舰版与团队版三档套餐，覆盖每月100GB至1000GB流量和3至20台设备，支持年付方案，方便按设备数量和流媒体需求选择。",
+          "AI_HERO_SUBTITLE": "三档套餐按需选",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖多人多设备",
+          "AI_HIGHLIGHT_2": "年付方案更省费用",
+          "AI_HIGHLIGHT_3": "按客户端文档导入订阅",
+          "AI_PLANS_INTRO": "基础版每月15元含100GB流量，旗舰版每月35元含300GB并享IPLC专线，团队版每月85元含1000GB流量。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量，在基础版、旗舰版、团队版之间选定一档。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_2": "核对在线设备数、流量上限和客户端系统版本要求。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "按所用客户端附带的订阅配置文档，导入订阅并完成连接。",
+          "AI_STEP_TITLE_3": "依文档配置订阅",
+          "AI_VISUAL_TITLE": "三档套餐任你挑",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。若家中手机、平板、电脑合计超过 3 台，建议直接选择旗舰版。",
+          "AI_FAQ_ANSWER_2": "旗舰版提供 IPLC 专线并对游戏加速做了优化，普通线路节点池在基础版中提供。对延迟敏感或有联机游戏需求的用户优先考虑旗舰版。",
+          "AI_FAQ_ANSWER_3": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。轻度浏览与视频选基础版，4K 流媒体与多设备并行选旗舰版，小团队共享选团队版。",
+          "AI_FAQ_ANSWER_4": "年付价格分别为基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，相比月付 ¥15、¥35、¥85 更划算，长期使用建议按年支付。",
+          "AI_FAQ_ANSWER_5": "常见客户端包括 Clash Verge、v2rayN、Shadowrocket、Quantumult X、Surge、sing-box 与 NekoBox，可在 Windows、macOS、iOS、Android 及路由器系统上按客户端文档导入订阅使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个套餐可以同时几台设备在线？",
+          "AI_FAQ_QUESTION_2": "旗舰版和基础版在节点线路上有什么区别？",
+          "AI_FAQ_QUESTION_3": "每个月的流量额度怎么选？",
+          "AI_FAQ_QUESTION_4": "月付和年付价格差多少？",
+          "AI_FAQ_QUESTION_5": "支持哪些客户端和系统？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "23af3a2678099cb4248ed92b23435a18d614540cb0812ac6b9360ae584c6f59d",
+    "sitemap.xml": "19767f6ddedeff079d56eba497e696d02302c050baf75d0704d30646ecc28907",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "d8ef932a79f52eed8bcb349e2c5d39f6ad3de0f82b883b2f26cbff06479a8ecf"
+}
